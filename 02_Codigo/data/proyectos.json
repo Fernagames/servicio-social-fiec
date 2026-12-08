@@ -1,0 +1,19 @@
+{
+    "fechaActualizacion": "Noviembre 2026",
+    "proyectos": [
+        {
+            "titulo": "Apoyo Técnico en la Oficina de Equiparación de Oportunidades",
+            "descripcion": "Brindar soporte técnico y acompañamiento a estudiantes con discapacidad en el uso de herramientas tecnológicas.",
+            "modalidad": "Presencial",
+            "cupos": 3,
+            "requisitos": "Estudiantes de Informática Aplicada o Ing. Informática."
+        },
+        {
+            "titulo": "Alfabetización Digital para la Comunidad",
+            "descripcion": "Enseñar habilidades básicas de computación y uso de internet a miembros de la comunidad de Los Santos.",
+            "modalidad": "Virtual / Presencial",
+            "cupos": 5,
+            "requisitos": "Haber cursado el primer año."
+        }
+    ]
+}
